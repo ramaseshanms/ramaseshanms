@@ -21,12 +21,6 @@
 
 ---
 
-## Currently building
-
-**DeepCache** — GPU-accelerated adaptive KV cache engine in C++/CUDA. Uses learning-based eviction policies to dynamically tier between GPU VRAM and host memory, targeting HBM/PCIe traffic minimization for long-context LLM inference. The KV cache is where long-context cost actually lives; this is an attempt to fix it at the kernel level.
-
----
-
 ## Projects
 
 | Project | What it does | The number that matters |
@@ -56,10 +50,16 @@ I publish technical deep-dives on LLM quantization, Vulkan optimization, edge in
 
 ---
 
+## What's next
+
+The intersection of fast inference and agentic AI is where I'm focused. Multi-step agents are only as capable as their underlying compute is fast and cheap — and that's a kernel-level problem. Actively learning, building, and looking for problems in this space.
+
+---
+
 ## Open to
 
-Founding engineer and AI infrastructure roles — **remote, $130k+**.
+Founding engineer and AI infrastructure roles.
 
-Best fit: teams where inference speed is a real constraint — edge AI, on-device LLMs, autonomous systems, or serious LLM serving infrastructure. I work best when the hardware problem is the product problem.
+Best fit: teams where inference speed is a real constraint — edge AI, on-device LLMs, autonomous systems, agentic systems, or serious LLM serving infrastructure. I work best when the hardware problem is the product problem.
 
 **[m.s.ramaseshan@gmail.com](mailto:m.s.ramaseshan@gmail.com)**
